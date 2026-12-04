@@ -100,6 +100,16 @@
       "url": "https://skills.sh/code-dimension/code-dimension-skills/cloudflare-stream"
     },
     {
+      "id": "openspec-reconcile-specs",
+      "name": "OpenSpec Reconcile Specs",
+      "description": "Reconcile main OpenSpec specs with manually implemented behavior using local changes, a description, or selected Git commits.",
+      "creator": "Code Dimension",
+      "creatorType": "Organization",
+      "types": ["Skill"],
+      "categories": ["Spec-Driven Development", "OpenSpec"],
+      "url": "https://skills.sh/code-dimension/code-dimension-skills/openspec-reconcile-specs"
+    },
+    {
       "id": "daisyui",
       "name": "daisyUI official",
       "description": "Official guidance for building interfaces with daisyUI components, themes, and semantic colors.",
